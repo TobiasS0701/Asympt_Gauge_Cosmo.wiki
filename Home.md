@@ -2,7 +2,7 @@
 ### Abstract:
 This master's thesis begins by revisiting the infrared triangle of electrodynamics with massless charged particles in Minkowski spacetime. Asymptotic symmetries and memory effects of non-Abelian gauge theories are also considered.
 This first part points out previously unmentioned inconsistencies and approximations in the asymptotic symmetry and memory effect analysis.
-For the asymptotic symmetries, this mainly concerns the ``extended phase space" at null infinity.
+For the asymptotic symmetries, this mainly concerns the "extended phase space" at null infinity.
 The invertibility of the associated symplectic form relies on the independence of the fields in the soft sector from the gauge fields. This independence turns out to be incompatible with the definition of the soft sector fields.
 Moreover, some remarks on asymptotic expansions of the gauge fields are made, showing that these are not always possible.
 The original second part of the thesis studies asymptotic symmetries of gauge theories at future null infinity in a spatially flat, decelerated expanding FLRW spacetime. Conformally coupled massless scalar fields and massless Dirac fields are considered, mainly to investigate their fall-off conditions. Their phase spaces at null infinity are also established.
