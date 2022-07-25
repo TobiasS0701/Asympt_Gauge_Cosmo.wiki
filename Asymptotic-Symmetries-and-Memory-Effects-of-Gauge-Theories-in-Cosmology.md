@@ -1,4 +1,4 @@
-# [Asymptotic Symmetries and Memory Effects of Gauge Theories in Cosmology](https://github.com/TobiasS0701/Asympt_Gauge_Cosmo/files/9176965/Tobias_Schroeder_Asymptotic_Symmetries_and_Memory_Effects_of_Gauge_Theories_in_Cosmology_electronic_version.pdf)
+# [PDF: Asymptotic Symmetries and Memory Effects of Gauge Theories in Cosmology](https://github.com/TobiasS0701/Asympt_Gauge_Cosmo/files/9176965/Tobias_Schroeder_Asymptotic_Symmetries_and_Memory_Effects_of_Gauge_Theories_in_Cosmology_electronic_version.pdf)
 ### Abstract:
 This master's thesis begins by revisiting the infrared triangle of electrodynamics with massless charged particles in Minkowski spacetime. Asymptotic symmetries and memory effects of non-Abelian gauge theories are also considered.
 This first part points out previously unmentioned inconsistencies and approximations in the asymptotic symmetry and memory effect analysis.
